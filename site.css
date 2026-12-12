@@ -14,4 +14,11 @@ img {width: 300px;} text-align: center; }
 #introduction p {font-size: 120%; line-height: 1.5;}
 
 
-.profile { tex
+.profile { text-align: center; flex: 1;background: #d5720e; border-radius: 12px;}
+.profile img { width: 150px; border-radius: 12px;}
+.profile p { font-size: 200%; color:#841111}
+ 
+.navigation {background: #d5720e; padding: 20px; border-radius: 12px;}
+.navigation h2 { margin-top: 0;}
+.navigation li {margin-bottom: 8px;}
+.navigation a { color: #841111; font-weight: bold;}
