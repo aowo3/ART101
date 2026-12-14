@@ -10,7 +10,8 @@ let buttonCreature = {
 $("#needy-button").click(function () { count = count + 1; let arrayPosition = count - 1;
     let currentMood = buttonCreature.moods[arrayPosition]; 
     console.log(count);console.log(arrayPosition); console.log(currentMood); 
-
+    
+    
     let message = "<p>You pet me " + count + " times.</p>";
     message = message + "<p>I am feeling... " + currentMood + ".</p>"; 
     message = message + "<p>You may know may me as " + buttonCreature.name + ".</p>";
