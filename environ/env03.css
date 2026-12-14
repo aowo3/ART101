@@ -1,0 +1,32 @@
+Body { background-image: url(Hippiesunlike.JPG); text-align: center;
+    h1 {font-family: cursive; font-size: 70px;} p {font-family: 'Courier New', Courier, monospace;}}
+
+#page {max-width: 800px; margin: 0 auto 0 auto; background: #e27323;padding: 50px; border-radius: 15px; flex: 1;}
+
+#intro {background-color: #de5b15; border-radius: 15px; color: orange; 
+    padding: 20px; border: 10px solid #d03d10;}
+
+button {background-color:#d03d10; opacity: 0.5; border-radius: 25px; color: #ffffff; align-self: center; padding: 20px; 
+    font-family: cursive; border: 5px double #ab310c; width: 200px; font-size: 30px; text-align: center}
+button:hover {opacity: 1.0;}
+
+#guide {background-color: #de5b15; border-radius: 35px; box-shadow: 5px 5px; width: auto}
+#guide img {width:80px; opacity: 0;}
+#guide img:hover {opacity: 1;}
+
+#star img {width: 80px; display: block; margin: auto;}
+#star {margin: 0 auto;}
+
+.top {display: block ; gap: 20px; align-items: center; margin: 0 0 25px 0;}
+
+
+.main {display: flex; gap: 20px; align-items: flex-start; margin: 0 0 25px 0; justify-content: center;}
+
+
+#moon {color:white; background-color: #ffc773; border-radius: 35px; opacity: 0.1; box-shadow: 5px 5px;}
+#moon img {width: 300px;}
+#moon:hover {opacity: 0.5;}
+
+#sun {color:#ffc773; background-color: white; border-radius: 40px; opacity: 0.1; box-shadow: 10px 10px;}
+#sun img {width: 300px;}
+#sun:hover {opacity: 0.5;}

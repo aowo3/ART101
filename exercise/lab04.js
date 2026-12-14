@@ -20,6 +20,5 @@ $("#needy-button").click(function () { count = count + 1; let arrayPosition = co
 
     
     $("#output").html(message); 
-
 });
 
