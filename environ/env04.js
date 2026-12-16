@@ -25,11 +25,11 @@ $(document).ready(function(){ $("#ebutton").click(function() { $(".main").animat
 
 
 function askNumber(whatNumber){
-    let userNumber = prompt("Guess 1-10?");
+    let userNumber = prompt("Between 1-10, which number will change the page?");
 
-    if (userNumber == whatNumber){ $("#page").addClas("blue");}
+    if (userNumber == whatNumber){ $("#page").css("background-color", "black").animate({"max-width": "2000px"});}
 
-    else {$("#page").show();}
+    else {$("#page").css().animate({"max-width": "500px"});}
 }
 
-$("#star2").click(function () {askNumber(3); });
+$("#star2").click(function () {askNumber(5); });
