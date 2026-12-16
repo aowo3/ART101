@@ -29,7 +29,7 @@ function askNumber(whatNumber){
 
     if (userNumber == whatNumber){ $("#page").css("background-color", "black").animate({"max-width": "2000px"});}
 
-    else {$("#page").animate({"max-width": "500px"});}
+    else {$("#page").animate({"max-width": "400px"});}
 }
 
 $("#star2").click(function () {askNumber(5); });
