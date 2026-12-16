@@ -21,7 +21,7 @@ button:hover {opacity: 1.0;}
 .top {display: block ; gap: 20px; align-items: center; margin: 0 0 25px 0;}
 
 #stars {font-size: larger; color: white;
-     animation-name: change; animation-duration: 5s;}
+     animation-name: change; animation-duration: 10s;}
 @keyframes change {from {color:#e27323;} to {color: white;} }
 
 .middle {padding-bottom: 30px;}
