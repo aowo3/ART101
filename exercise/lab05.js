@@ -6,7 +6,4 @@ function askNumber(whatNumber){
     else {$("#output").html("You got it wroooong!");}
 }
 
-$("#good-button").click(function () {
-    askNumber(3);
-
-});
+$("#good-button").click(function () {askNumber(3); });

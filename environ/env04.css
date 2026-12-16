@@ -1,0 +1,41 @@
+Body { background-image: url(Hippiesunlike.JPG); text-align: center;
+    h1 {font-family: cursive; font-size: 70px;} p {font-family: 'Courier New', Courier, monospace;}}
+
+#page {max-width: 800px; margin: 0 auto 0 auto; background: #e27323;padding: 50px; border-radius: 15px; flex: 1;}
+
+#intro {background-color: #de5b15; border-radius: 15px; color: orange; 
+    padding: 20px; border: 5px solid #d03d10;}
+
+button {background-color:#d03d10; opacity: 0.05; border-radius: 25px; color: #ffffff; align-self: center; padding: 10px; 
+    font-family: cursive; border: 5px double #ab310c; width: 200px; font-size: 30px; text-align: center}
+button:hover {opacity: 1.0;}
+
+
+#guide {background-color: #de5b15; border-radius: 35px; border: 5px double #d03d10; width: 400px; padding: 10px ;
+   display: block; margin: auto; margin-top: 50px; margin-bottom: 50px;}
+#guide img {width:150px;}
+
+#star img {width: 80px; display: block; margin: auto;}
+#star {margin: 0 auto;}
+
+.top {display: block ; gap: 20px; align-items: center; margin: 0 0 25px 0;}
+
+#stars {font-size: larger; color: white;
+     animation-name: change; animation-duration: 5s;}
+@keyframes change {from {color:#e27323;} to {color: white;} }
+
+.middle {padding-bottom: 30px;}
+
+
+.main {display: flex; gap: 20px; align-items: flex-start; margin: 0 0 25px 0; justify-content: center;
+    border-radius: 20px; padding: 40px; opacity: 0.0;}
+
+
+#moon {color:white; background-color: #ffc773; border-radius: 35px; padding: 10px; box-shadow: 2px 2px;}
+#moon img {width: 300px;}
+
+#sun {color:#ffc773; background-color: white; border-radius: 40px; box-shadow: 5px 5px; padding: 10px;}
+#sun img {width: 300px;}
+
+#star2 {align-self: center;}
+#star2 img {width: 100px}
