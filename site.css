@@ -4,22 +4,27 @@ h1 {color: #c57000;font-family: Century; font-size: 70px;}
 img {width: 300px;} text-align: center; }
 
 
-#page {max-width: 900px; margin: 0 auto 0 auto; background: #ffad5a;padding: 25px;}
+#page {max-width: 900px; margin: 0 auto 0 auto; background: #ffad5a;padding: 25px;
+animation-name: change; animation-duration: 10s;}
+@keyframes change {from {background-color:#ffad5a;} to {background-color: #e27323;} }
 #page img {width: 150; border-radius: 12px;}
 
 .top-section {display: flex; gap: 20px; align-items: flex-start; margin: 0 0 25px 0;}
 
-#introduction { background: #d5720e; padding: 20px; border-left: 10px solid #e69f3d; flex: 1; border-radius: 12px;}
+#introduction { background: #d5720e; padding: 20px; border-left: 10px solid #e69f3d; flex: 1; border-radius: 12px; opacity: 0.1;}
 #introduction h3 {margin-top: 0;}
 #introduction p {font-size: 120%; line-height: 1.5;}
+#introduction:hover {opacity: 1;}
 
 
-.profile { text-align: center; flex: 1;background: #d5720e; border-radius: 12px;}
+.profile { text-align: center; flex: 1;background: #d5720e; border-radius: 12px; opacity: 0.1;}
 .profile img { width: 150px; border-radius: 12px;}
 .profile p { font-size: 200%; color:#841111}
+.profile:hover {opacity: 1;}
  
-.navigation {background: #d5720e; padding: 20px; border-radius: 12px; text-align: left;}
+.navigation {background: #d5720e; padding: 20px; border-radius: 12px; text-align: left; opacity: 0.1;}
 .navigation h2 { margin-top: 0; text-align: center;}
 .navigation li {margin-bottom: 8px;}
 .navigation a { color: #841111; font-weight: bold;}
 .navigation p {font-size: 150%;}
+.navigation:hover {opacity: 1;}
