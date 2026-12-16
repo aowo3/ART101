@@ -14,8 +14,9 @@ function askNumber(whatNumber){
 $("#star2").click(function() {askNumber(5); })
 
 $(document).ready(function(){ $("#reveal-button").click(function() { $("#guide").slideUp(2500).animate({"width": "500px"});
-    $("#guide p").text("My name is Sunny... explore around") 
-    $("#guide").slideDown(2000) ;})
+    $("#guide p").text("My name is Sunny... explore around");
+    $("#guide").slideDown(2000);
+    $("#guide img").css({"transform": "rotate(180deg)"}) })
 })
 
 $(document).ready(function() { $("#moon").mouseover(function() {$("#moon").css("background-color","#ffc773");})
