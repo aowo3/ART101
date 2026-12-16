@@ -32,4 +32,5 @@ function askNumber(whatNumber){
     else {$("#page").animate({"max-width": "450px"});}
 }
 
-$("#star2").click(function () {askNumber(5); });
+$("#star2").click(function() {askNumber(5); });
+
